@@ -18,7 +18,7 @@ test('get started link1',{tag:["@invalid"]}, async ({ page }) => {
 });
 
 
-test('get started link2',{tag:["@smoke","@tnr"]}, async ({ page }) => {
+test('get started link2',{tag:["@smoke","@TNR"]}, async ({ page }) => {
   await page.goto('https://playwright.dev/');
 
   
